@@ -1,0 +1,50 @@
+using ConsoleApp1;
+
+namespace TestProject1
+{
+    [TestClass]
+    public sealed class Test1
+    {
+        [TestMethod]
+        public void TestMeZwrocTrueJesliPierwsza()
+        {
+            Assert.AreEqual(true, Obliczenia.czyPierwsza(5));
+        }
+        [TestMethod]
+        public void TestMeZwrocFalseJesliNiePierwsza()
+        {
+            Assert.AreEqual(false, Obliczenia.czyPierwsza(25));
+        }
+        [TestMethod]
+        public void TestMeZwrocFalseJesliJeden()
+        {
+            Assert.AreEqual(false, Obliczenia.czyPierwsza(1));
+        }
+        [TestMethod]
+        public void TestMeZwrocTrueJesliArgumentemLiczbaZlozona()
+        {
+            Assert.AreEqual(false, Obliczenia.czyPierwsza(12));
+        }
+
+        [TestMethod]
+        public void TestMeWykladnikZero()
+        {
+            Assert.AreEqual(1, Obliczenia.potega(5,0));
+        }
+        [TestMethod]
+        public void TestMeWykladnikJeden()
+        {
+            Assert.AreEqual(5, Obliczenia.potega(5,1));
+        }
+        [TestMethod]
+        public void TestMeWykladnikDodatni()
+        {
+            Assert.AreEqual(125, Obliczenia.potega(5,3));
+        }
+        [TestMethod]
+        public void TestMeWykladnikUjemny()
+        {
+            Assert.AreEqual(0.2, Obliczenia.potega(5,-1));
+        }
+    }
+}
